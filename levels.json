@@ -1,7 +1,17 @@
 {
   "format": 1,
-  "version": "2026-12-09 built-in levels (no changes)",
-  "global": {},
+  "version": "2026-12-09b higher pass targets (0.66..0.88, easy cut 0.10)",
+  "global": {
+    "targetFractionFirst": 0.66,
+    "targetFractionLast": 0.88,
+    "easyTargetCut": 0.10
+  },
   "stages": {},
-  "levels": {}
+  "levels": {
+    "130": { "target": -0.03 },
+    "132": { "target": -0.03 },
+    "134": { "target": -0.03 },
+    "135": { "target": -0.03 },
+    "140": { "target": -0.03 }
+  }
 }
