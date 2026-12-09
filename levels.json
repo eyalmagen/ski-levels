@@ -1,17 +1,51 @@
 {
   "format": 1,
-  "version": "2026-12-09b higher pass targets (0.66..0.88, easy cut 0.10)",
+  "version": "2026-12-09c harder: targets 0.80..0.88, more obstacles, one more must-jump",
   "global": {
-    "targetFractionFirst": 0.66,
+    "targetFractionFirst": 0.8,
     "targetFractionLast": 0.88,
-    "easyTargetCut": 0.10
+    "easyTargetCut": 0.12,
+    "densityBoost": 1.6,
+    "barrierBase": 2
   },
   "stages": {},
   "levels": {
-    "130": { "target": -0.03 },
-    "132": { "target": -0.03 },
-    "134": { "target": -0.03 },
-    "135": { "target": -0.03 },
-    "140": { "target": -0.03 }
+    "28": {
+      "target": -0.034
+    },
+    "30": {
+      "target": -0.017
+    },
+    "33": {
+      "barriers": -1,
+      "density": 0.8
+    },
+    "39": {
+      "target": -0.017
+    },
+    "40": {
+      "target": -0.042
+    },
+    "68": {
+      "target": -0.017
+    },
+    "76": {
+      "target": -0.034
+    },
+    "122": {
+      "target": -0.051
+    },
+    "130": {
+      "target": -0.076
+    },
+    "134": {
+      "target": -0.076
+    },
+    "135": {
+      "target": -0.051
+    },
+    "140": {
+      "target": -0.085
+    }
   }
 }
