@@ -1,11 +1,11 @@
 {
   "format": 1,
-  "version": "2026-12-09c harder: targets 0.80..0.88, more obstacles, one more must-jump",
+  "version": "2026-12-11 harder early levels (easy cut 0.05), more obstacles (density 1.9)",
   "global": {
     "targetFractionFirst": 0.8,
     "targetFractionLast": 0.88,
-    "easyTargetCut": 0.12,
-    "densityBoost": 1.6,
+    "easyTargetCut": 0.05,
+    "densityBoost": 1.9,
     "barrierBase": 2
   },
   "stages": {},
@@ -46,6 +46,9 @@
     },
     "140": {
       "target": -0.085
+    },
+    "186": {
+      "barriers": -1
     }
   }
 }
