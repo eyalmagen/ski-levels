@@ -1,6 +1,8 @@
 {
   "format": 1,
-  "version": "2026-12-25 eight races per mountain, slower early Mia, targets with about half the old spare",
+  "version": "2026-12-25 debug on for testing before release",
+  "debug": true,
+  "testers": [],
   "global": {
     "targetFractionFirst": 0.8,
     "targetFractionLast": 0.88,

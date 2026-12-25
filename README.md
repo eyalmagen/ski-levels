@@ -15,6 +15,8 @@ the app keeps the last good copy, or the built-in levels.
 {
   "format": 1,
   "version": "free text, shows in logs",
+  "debug": false,
+  "testers": ["1A2B3C4D"],
   "global": { "targetFractionLast": 0.88 },
   "stages": { "3": { "density": 1.1 } },
   "levels": { "37": { "target": 0.05, "barriers": 1 } }
@@ -23,6 +25,20 @@ the app keeps the last good copy, or the built-in levels.
 
 Any key can be left out; missing = the built-in value. A file with an out-of-range value or a typo is
 rejected whole.
+
+### debug and testers (app builds from 2026-12-26)
+
+Debug opens every level on the map and every piece of clothing. It applies as soon as the app has downloaded the
+file (no second launch): wait up to 10 minutes after a push, open the app, open the map.
+
+| key | meaning |
+|---|---|
+| debug | true = debug for **every player** who has the app. Must be false (or gone) once the game is public. |
+| testers | debug only on these phones. The code is in the app: Settings, next to the version number. |
+
+A level passed in debug counts, so that phone's progress jumps ahead.
+
+This repo is public: anyone can read it, only its owner can change it. Never put a password or a key in it.
 
 ### global (all levels)
 
@@ -42,6 +58,22 @@ rejected whole.
 | squallSpacing / squallLength | 170 / 70 | 100..400 / 40..100 | blizzard: metres between squall starts (x1..1.3) and the longest squall (shortest is 40 m) |
 | reactionTime | 0.5 | 0.2..1 | blizzard: the fairness bot reacts to a gate this long after the whiteout shows it |
 | blizzardTargetCut | 0.5 | 0..1 | blizzard: share of the red/gold gate points hidden by the whiteout left out of the target (stars keep them) |
+
+Not level difficulty, also in global (app builds from 2026-12-26):
+
+| key | built-in | range | meaning |
+|---|---|---|---|
+| steerSpan | 350 | 250..480 | half the steering bar: smaller = full turn closer to the middle |
+| maxTurnRate / turnAccel | 230 / 1500 | 170..300 / 900..2400 | how fast she turns, and how fast the turning builds up (degrees) |
+| steerGain / edgeGrip / carveRate | 8 / 23 / 13 | 5..12 / 16..32 / 8..18 | how eagerly she follows the finger |
+| ropeCrashSpeed | 5.5 | 3.5..12 | hitting the rope harder than this (m/s) is a fall |
+| stumbleTree / stumbleLow | 2.4 / 3.2 | 1.2..5 / 1.6..6 | hitting a tree / rock slower than this is only a stumble |
+| adFirstLevel / adFirstFreeRuns | 8 / 5 | 2..200 / 1..100 | no full-screen ads below this level / before this many Free Ski runs |
+| adRunsBetween | 4 | 1..50 | run ends between two ads (4 = at most every 5th) |
+| adMinGapSeconds / adSessionGrace | 150 / 120 | 30..3600 / 0..3600 | least time between ads / no ads this long after opening |
+| coachedRuns / coachedLevels | 3 / 3 | 0..20 | coaching hints for the first runs / levels |
+
+The steering and crash keys change how winnable levels are: always run the check before pushing them.
 
 ### stages ("1".."10") and levels ("1".."200")
 
