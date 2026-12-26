@@ -17,6 +17,7 @@ the app keeps the last good copy, or the built-in levels.
   "version": "free text, shows in logs",
   "debug": false,
   "testers": ["1A2B3C4D"],
+  "adTesters": ["5E6F7A8B"],
   "global": { "targetFractionLast": 0.88 },
   "stages": { "3": { "density": 1.1 } },
   "levels": { "37": { "target": 0.05, "barriers": 1 } }
@@ -37,6 +38,13 @@ file (no second launch): wait up to 10 minutes after a push, open the app, open 
 | testers | debug only on these phones. The code is in the app: Settings, next to the version number. |
 
 A level passed in debug counts, so that phone's progress jumps ahead.
+
+### adTesters (app builds with the money pilot, from 2027)
+
+A separate list of the same codes, for trying ads and purchases. These phones get Google's fake test ads (never the
+real ones) and an ad after every run, and Settings shows a `test ads` line with the consent answer. It unlocks
+nothing: `testers` and `debug` open all clothing, which would leave nothing to unlock by watching an ad. `debug`
+never turns anyone into an ad tester.
 
 This repo is public: anyone can read it, only its owner can change it. Never put a password or a key in it.
 
@@ -72,6 +80,7 @@ Not level difficulty, also in global (app builds from 2026-12-26):
 | adRunsBetween | 4 | 1..50 | run ends between two ads (4 = at most every 5th) |
 | adMinGapSeconds / adSessionGrace | 150 / 120 | 30..3600 / 0..3600 | least time between ads / no ads this long after opening |
 | coachedRuns / coachedLevels | 3 / 3 | 0..20 | coaching hints for the first runs / levels |
+| rewardUnlocksPerDay | 1 | 0..10 | clothing pieces a player may unlock a day by watching an ad; 0 = none (app builds with the money pilot) |
 
 The steering and crash keys change how winnable levels are: always run the check before pushing them.
 
