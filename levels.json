@@ -1,8 +1,13 @@
 {
   "format": 1,
-  "version": "2026-12-25 debug on for testing before release",
-  "debug": true,
+  "version": "2027-01-01 debug off, god mode",
+  "debug": false,
   "testers": [],
+  "godCode": "5c3c04a09f394c35e054411ff14bad98708ac84ab3af7f5e57a07fe2937b5537",
+  "moreGames": {
+    "android": "",
+    "ios": "https://apps.apple.com/developer/id1772559920"
+  },
   "global": {
     "targetFractionFirst": 0.8,
     "targetFractionLast": 0.88,
